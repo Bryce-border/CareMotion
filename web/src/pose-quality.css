@@ -1,0 +1,20 @@
+.poseQuality {
+  --ink:#914600; --wash:#fff5e3;
+  padding:13px 15px; margin:15px 0; border-radius:12px;
+  color:var(--ink); background:var(--wash); font-size:13px;
+}
+.poseQuality.confirmed {--ink:#086459;--wash:#eaf7f4}
+.poseQuality header {background:none;border:0;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.poseQuality header span {font-weight:600}
+.poseQuality p {color:inherit;line-height:1.55}
+.poseQuality summary {cursor:pointer;padding:12px 0 2px;font-weight:600}
+.poseQuality dl {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.poseQuality dt,.poseQuality small {font-size:12px;line-height:1.55;color:#526078}
+.poseQuality dd {margin:1px 0 0;font-size:16px;font-weight:650;font-variant-numeric:tabular-nums;color:#233854}
+.personList {display:grid;gap:8px;margin:14px 0;min-width:0}
+.personList article {padding:12px;border-radius:12px;background:#edf7f5;color:#106656}
+.personList article.low {background:#fff3df;color:#8b5205}
+.personList article>div {display:flex;align-items:baseline;justify-content:space-between;gap:5px;flex-wrap:wrap;font-size:14px}
+.personList article span,.personList small {font-size:12px;line-height:1.7}
+.personList>small {color:#51657b}
+.personList>p {margin:0;color:#8b5205}

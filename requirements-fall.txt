@@ -1,0 +1,4 @@
+# Optional, computer-side local temporal inference (weights are downloaded separately).
+# ONNX Runtime 1.x and NumPy 1.26–2.x; install in the same Python env as requirements.txt.
+numpy>=1.26,<3
+onnxruntime>=1.18,<2

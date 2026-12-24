@@ -1,0 +1,36 @@
+.careAlertBar,.careAlertIntro,.careAlertActions,.careAlertHead,.careAlertButtons{display:flex;align-items:center;gap:10px}
+.careAlertBar{justify-content:space-between;flex-wrap:wrap;margin:0 0 18px;padding:13px 16px;background:#fff;border:1px solid #dfe6ef;border-radius:14px;font-size:14px}
+.careAlertIntro>svg{color:#08776e;flex:none}.careAlertIntro p,.careAlertBar>p{font-size:12px;line-height:1.55}.careAlertBar>p{width:100%;color:#854002}
+.careAlertActions{flex-wrap:wrap;gap:7px}.careAlertActions button{min-height:38px;border-radius:9px;padding:0 12px;border:1px solid #dfe6ef;font-size:13px;color:#334864}
+.careAlertActions button:hover{background:#f5f8ff}.careAlertActions button[aria-pressed=true]{color:#056859;background:#e8f7f4;border-color:#c3e3da}.careAlertActions svg{width:16px;height:16px}
+.careAlertDialog{--signal:#984600;--tint:#fff4dd;width:min(420px,92vw);text-align:left;margin:auto;max-height:90dvh;overflow-y:auto}
+.careAlertDialog.urgent{--signal:#b71e34;--tint:#fff0f1}.careAlertDialog.exercise{--signal:#2552bd;--tint:#edf3ff}
+.careAlertDialog::backdrop{background:#091629a6}.careAlertHead{padding:18px 24px;color:var(--signal);background:var(--tint);font-weight:700}.careAlertHead small{margin-left:auto}
+.careAlertBody{padding:22px 24px 24px}.careAlertBody h2{font-size:26px;line-height:1.35;margin:0}.careAlertSource{font-size:14px;color:#5a6982;margin-top:8px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.careAlertBody p{margin:18px 0 10px;color:#1f304e;font-size:16px;line-height:1.65}.careAlertBody .careAlertLost{color:#a12729;font-weight:600}.careAlertBody small{display:block;color:#637189;line-height:1.65}
+.careAlertButtons{margin-top:24px}.careAlertButtons button{flex:1;min-height:46px;font-weight:600;font-size:14px;border:1px solid #d9e1eb;border-radius:11px}.careAlertButtons button:last-child{flex:1.5;color:white;background:var(--signal);border-color:transparent}
+@media(max-width:540px){.careAlertBar{padding:12px}.careAlertActions button{min-height:40px;padding:0 9px}.careAlertBody{padding:18px}.careAlertHead{padding:15px 18px}.careAlertIntro{align-items:flex-start}}
+.careModels{padding:14px 0;border-bottom:1px solid #e3e9f0;font-size:13px;color:#53647b}.careModels>div{display:flex;justify-content:space-between;gap:8px;margin:5px 0}.careModels b{color:#253957;font-weight:600}.careModels small{display:block;margin-top:10px;line-height:1.6;font-size:12px}
+.reviewLine{margin:12px 0;padding:11px 13px;background:#edf6f5;color:#195351;border-radius:10px;font-size:14px;line-height:1.6;overflow-wrap:anywhere}.reviewLine strong{display:block;font-size:12px;color:#276962;margin-bottom:3px}
+
+.dwellLine,.dwellNotice{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-radius:10px;line-height:1.55}
+.dwellLine{padding:9px 12px;margin:9px 0;color:#205b63;background:#eaf6f4;font-size:13px;font-variant-numeric:tabular-nums}
+.dwellLine.warning,.dwellNotice{background:#fff5df;color:#844c04}.dwellLine.alarm{background:#ffecef;color:#ab1833}
+.dwellNotice{border:1px solid #f0d49e;padding:12px 16px;margin-bottom:14px;font-size:14px;overflow-wrap:anywhere}
+.dwellNotice p{color:inherit;font-size:13px}.dwellNotice button{background:#fff;border:1px solid #ead4a6;padding:8px 14px;border-radius:8px;color:inherit}
+.careAside .dwellGuide{font-size:12px;line-height:1.6;color:#596c7d}
+
+.careAlertDialog{width:min(458px,94vw);border:0;border-radius:20px;padding:0;color:#142541;background:white;box-shadow:0 18px 70px #07162247}
+.careAlertDialog.watch{--signal:#765200;--tint:#ffdf59}
+.careBrand{display:flex;align-items:center;gap:7px;padding:13px 21px 10px;font-size:15px;font-weight:750}
+.careBrand span{margin-left:auto;font-size:12px;color:#62748a;font-weight:500}
+.careAlertHead{padding:11px 21px;font-size:16px}.careAlertDialog.urgent .careAlertHead{color:#fff;background:#c92337}
+.careAlertDialog.watch .careAlertHead{color:#493606}.careAlertBody{padding:16px 21px 19px}.careAlertBody h2{font-size:22px}
+.careAlertBody p{margin:12px 0 8px;font-size:15px}.careAlertButtons{margin-top:14px}
+.proofBox{width:100%;max-width:420px;margin:12px auto 0;--signal:inherit}.proofBox .proofImage{position:relative;background:#101b2c;border-radius:12px;overflow:hidden}
+.proofBox .proofImage img{display:block;width:100%;height:clamp(155px,29dvh,268px);object-fit:contain;max-width:none;border-radius:0}
+.proofImage>span{position:absolute;display:flex;gap:5px;align-items:center;top:9px;left:9px;border-radius:6px;background:#081225c9;color:white;font-size:12px;padding:5px 8px}
+.proofControls{display:flex;align-items:center;gap:11px;margin-top:9px;font-size:12px;font-variant-numeric:tabular-nums}.proofControls button{border-radius:8px;background:#203554;color:white;padding:8px 11px;min-width:65px;justify-content:center}.proofControls input{flex:1;width:0;min-width:36px;accent-color:var(--signal,#2552bd);padding:0;height:24px}.proofControls span{white-space:nowrap}
+.proofBox small{color:#657993;font-size:11px}.proofLost{padding:10px 12px;background:#f3f6fa;border-radius:9px;font-size:13px;margin-top:12px;color:#566780}
+.proofHistory{margin-top:8px;color:#2457a9;font-size:13px}.proofHistory summary{cursor:pointer}.proofHistory .proofImage img{max-height:200px}
+@media(max-width:480px){.careAlertBody{padding:14px}.careAlertButtons button{min-height:41px}.careAlertBody h2{font-size:20px}.careAlertHead{padding:10px 14px}}

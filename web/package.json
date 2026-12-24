@@ -1,0 +1,1 @@
+{"name":"pinesight","private":true,"version":"0.8.0","type":"module","scripts":{"build":"tsc --noEmit && vite build --outDir dist-hub"},"dependencies":{"@types/react":"^19.3.4","@types/react-dom":"^19.3.0","lucide-react":"^1.95.0","react":"^19.3.1","react-dom":"^19.3.1","typescript":"^5.9.3","vite":"^7.3.8"}}

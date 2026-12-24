@@ -1,0 +1,8 @@
+id: pinesight
+name: PineSight
+name[zh]: 松果视界
+version: 0.4.0
+icon: icon.png
+author: PineSight
+desc: Application hub and local device bridge
+desc[zh]: 设备软件管理中心与本地调试桥梁

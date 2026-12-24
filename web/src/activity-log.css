@@ -1,0 +1,10 @@
+.activityLog{margin:22px 0;padding:20px;min-width:0;font-variant-numeric:tabular-nums}
+.activityTop,.activityValues{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.activityTop{justify-content:space-between}.activityTop h2{font-size:18px;margin:0}
+.activityLog p,.activityLog small{font-size:13px;line-height:1.6;color:#53657d;margin-top:8px;display:block}
+.activityMode{margin:14px 0 3px;padding:10px 12px;color:#24524f;background:#eef8f6;font-size:13px;border-radius:10px;line-height:1.5}
+.activityList{max-height:360px;overflow:auto}.activityRow{padding:14px 0;border-bottom:1px solid #e6ecf5;font-size:13px}
+.activityTrack{display:flex;overflow:hidden;border-radius:5px;height:7px;margin:10px 0;background:#f1f4f9}
+.activityValues{color:#485872;row-gap:5px}.activityValues i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.activityLog i.standing{background:#3570da}.activityLog i.sitting{background:#149582}.activityLog i.leaning{background:#d69027}.activityLog i.lying{background:#8665ba}.activityLog i.unknown{background:#9daac0}
+@media(max-width:540px){.activityLog{padding:14px}.activityTop button{padding:8px 10px}.activityValues{font-size:12px}}

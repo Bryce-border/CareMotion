@@ -1,0 +1,8 @@
+id: caremotion
+name: CareMotion
+name[zh]: 居家观察 CareMotion
+version: 0.8.0
+icon: icon.png
+author: PineSight
+desc: Local posture observation with optional private live sharing
+desc[zh]: 居家姿态辅助观察，非医疗监测

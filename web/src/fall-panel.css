@@ -1,0 +1,8 @@
+.fallPanel{margin:20px 0;padding:16px;border:1px solid #dce5f0;border-radius:14px;background:#f8faff;min-width:0;font-size:13px}
+.fallPanel header{background:none;border:0;padding:0;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fallPanel header div{display:grid;gap:5px}.fallPanel header small,.fallPanel header span,.fallPanel p{font-size:12px;color:#596a84;line-height:1.6}
+.fallPanel header .ready{color:#087469;font-weight:650}
+.fallResult{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px;padding:12px;border-radius:11px;background:#eef5ff}
+.fallResult strong{color:#284f9b}.fallResult span{font-variant-numeric:tabular-nums;color:#4c5d77}
+.fallPanel summary{cursor:pointer;margin-top:12px;font-weight:600;color:#365073}
+.fallPanel p{margin-top:9px;overflow-wrap:anywhere}

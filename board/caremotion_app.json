@@ -1,0 +1,1 @@
+{"id":"caremotion","category":"care","capabilities":["pose","cam-lstm","multi-person","local-event-state","live-stream","bytetrack","pose-quality","one-euro","minicpm-v-review","activity-summary","opt-in-periodic"],"name":"CareMotion 居家观察"}
